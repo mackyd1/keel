@@ -1,5 +1,7 @@
 # Keel
 
+[![ci](https://github.com/mackyd1/keel/actions/workflows/ci.yml/badge.svg)](https://github.com/mackyd1/keel/actions/workflows/ci.yml)
+
 Double-entry ledger API for CAD accounts. Transfers lock both rows, write a debit and a matching credit, and honor `Idempotency-Key` so a retried POST cannot move money twice.
 
 Clone and run locally: JWT auth, Postgres, Flyway, OpenAPI, Docker Compose, and integration tests against a real database.
