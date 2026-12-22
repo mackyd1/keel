@@ -2,7 +2,7 @@
 
 Double-entry ledger API for CAD accounts. Transfers lock both rows, write a debit and a matching credit, and honor `Idempotency-Key` so a retried POST cannot move money twice.
 
-Built as a compact Java service a recruiter can clone and run: JWT auth, Postgres, Flyway, OpenAPI, Docker Compose, and integration tests against a real database.
+Clone and run locally: JWT auth, Postgres, Flyway, OpenAPI, Docker Compose, and integration tests against a real database.
 
 ## Stack
 
