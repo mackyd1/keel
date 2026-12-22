@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keel</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: #f4f1ea;
+      color: #1c1917;
+    }
+    main {
+      max-width: 44rem;
+      margin: 10vh auto;
+      padding: 2rem;
+      background: #fff;
+      border: 1px solid #e7e0d4;
+      border-radius: 16px;
+    }
+    h1 { font-size: 2.2rem; letter-spacing: -0.04em; margin: 0 0 0.5rem; }
+    p { line-height: 1.55; color: #44403c; }
+    .meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.25rem 0; }
+    .meta span {
+      background: #f4f1ea;
+      border-radius: 999px;
+      padding: 0.25rem 0.7rem;
+      font-size: 0.85rem;
+    }
+    a { color: #0b57d0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Keel</h1>
+    <p>Double-entry ledger API. Register, open CAD accounts, deposit from the issuance account, and post idempotent transfers.</p>
+    <div class="meta">
+      <span>Java 21</span>
+      <span>Spring Boot</span>
+      <span>PostgreSQL</span>
+      <span>JWT</span>
+      <span>Docker Compose</span>
+    </div>
+    <p><a href="/swagger-ui.html">OpenAPI / Swagger UI</a> · <a href="/actuator/health">Health</a></p>
+    <p>Source: <a href="https://github.com/mackyd1/keel">github.com/mackyd1/keel</a></p>
+  </main>
+</body>
+</html>
